@@ -1,6 +1,6 @@
 <div align="center">
 
-# JUNAID SHEIKH
+# JUNAID 
 
 ### SOFTWARE DEVELOPER
 **Full Stack Engineering · Artificial Intelligence · Product Development**
@@ -19,7 +19,7 @@ Building practical digital products, intelligent applications, and scalable soft
 
 ## PROFESSIONAL PROFILE
 
-I am Junaid Sheikh, a software developer with an academic background in Artificial Intelligence and Data Science.
+I am Junaid , a software developer with an academic background in Artificial Intelligence and Data Science.
 
 My interests include full-stack application development, backend engineering, database-driven applications, and AI-powered software solutions.
 
