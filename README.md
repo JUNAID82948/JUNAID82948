@@ -1,15 +1,20 @@
 <div align="center">
 
-# JUNAID 
+# JUNAID
 
-### SOFTWARE DEVELOPER
-**Full Stack Engineering · Artificial Intelligence · Product Development**
+### FULL STACK DEVELOPER
 
-Building practical digital products, intelligent applications, and scalable software solutions.
+**Software Engineering · Artificial Intelligence · Product Development**
+
+Building practical digital products, full-stack applications, and intelligent software solutions.
 
 <a href="https://github.com/JUNAID82948">
   <img src="https://img.shields.io/badge/GitHub-JUNAID82948-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+<a href="https://junaid-digital.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-JUNAID%20DIGITAL-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
 <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Domain-AI%20%26%20Data%20Science-7C3AED?style=for-the-badge" />
 
@@ -19,18 +24,18 @@ Building practical digital products, intelligent applications, and scalable soft
 
 ## PROFESSIONAL PROFILE
 
-I am Junaid , a software developer with an academic background in Artificial Intelligence and Data Science.
+I am Junaid, a B.Tech student specializing in Artificial Intelligence and Data Science, with a strong interest in full-stack software development.
 
-My interests include full-stack application development, backend engineering, database-driven applications, and AI-powered software solutions.
+I enjoy building practical applications, developing backend services, working with databases, and exploring AI-powered software solutions.
 
-I enjoy transforming ideas into functional products, designing structured application architectures, and developing solutions that address real-world requirements.
+My focus is on creating useful digital products with clean interfaces, structured application architecture, and practical functionality.
 
-### Current Areas of Focus
+### CURRENT FOCUS
 - Full-stack web application development
-- REST API design and backend engineering
-- Database-driven applications
-- AI integration and intelligent automation
-- Authentication, authorization, and application security
+- Backend engineering and REST API development
+- Database design and management
+- Authentication and authorization
+- AI integration and intelligent applications
 - Maintainable software architecture
 
 ---
@@ -44,7 +49,7 @@ I enjoy transforming ideas into functional products, designing structured applic
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
 </p>
 
 ### Backend & Databases
@@ -54,86 +59,95 @@ I enjoy transforming ideas into functional products, designing structured applic
 
 ### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 </p>
 
-**Additional Technologies:** OpenAI API, Socket.IO, JWT, Mongoose, REST APIs, Cloudinary.
+**Additional Technologies:** JWT, Mongoose, REST APIs, Cloudinary, Nodemailer, PDFKit, ExcelJS, Jest, Supertest.
 
 ---
 
-## SELECTED PROJECTS
+## FEATURED PROJECTS
 
-### 01 — WEDORA | Wedding Operating System
+### 01 — KRISHI OS | AI Agriculture Operating System
 
-**An AI-powered wedding planning and operations management platform.**
+A full-stack agriculture platform focused on farm management and agricultural intelligence.
 
-WEDORA is designed as a centralized digital platform for coordinating wedding planning, guests, vendors, events, and operational activities.
+**Implemented Areas**
+- Farmer and farm management
+- Agriculture Brain and Farmer Copilot
+- Crop advisory and crop planning
+- Soil and irrigation advisory
+- Farm Health analysis
+- Satellite Intelligence
+- Weather and market intelligence
+- Crop marketplace modules
 
-**Key Modules**
-- AI wedding planning and budget assistance
-- Guest, family, RSVP, and seating management
-- Vendor, contract, and payment management
-- Event scheduling and timeline management
-- Hotel, room, and accommodation management
-- Transport, driver, and vehicle management
-- Digital invitations and QR-based features
-- Gallery, wedding memories, and guestbook
-- Real-time command center and notifications
-- Administrative roles and permission management
+**Technology:** React, Vite, Node.js, Express.js, MongoDB, Mongoose, JWT, Jest, Supertest.
 
-**Technology:** React, Vite, Node.js, Express.js, MongoDB, OpenAI API, Socket.IO
-
-**Repository:** [WEDORA Wedding OS](https://github.com/JUNAID82948/wedora-wedding-os)
+**Repository:** [KRISHI OS](https://github.com/JUNAID82948/krishi-os)
 
 ---
 
 ### 02 — SMART DUKAAN | Business Management System
 
-**A full-stack business management and point-of-sale solution.**
+A full-stack retail management and point-of-sale application designed to support shop operations.
 
-Designed to support shop operations through integrated billing, inventory, customer management, and business reporting.
-
-**Key Modules**
+**Implemented Areas**
 - POS billing and invoice generation
 - Product and inventory management
 - Sales and profit reporting
 - Customer and supplier management
-- Business dashboard and analytics
-- Stock monitoring and management
+- Business dashboard and reporting
+- Low-stock monitoring
+- PDF and Excel exports
 
-**Technology:** React, Node.js, Express.js, MongoDB
+**Technology:** React, Vite, Node.js, Express.js, MongoDB, Mongoose, JWT, Cloudinary, Nodemailer, PDFKit, ExcelJS.
 
 **Repositories:** [Frontend](https://github.com/JUNAID82948/smart-dekaan-frontend) · [Backend](https://github.com/JUNAID82948/smart-dekaan-backend)
 
 ---
 
-### 03 — MEDICAL APPOINTMENT SYSTEM
+### 03 — WEDORA | Wedding Management Platform
 
-**A web-based healthcare appointment management application.**
+A wedding management platform with a centralized administrative experience.
 
-Designed to connect patients, doctors, and administrators through a centralized appointment management system.
+**Verified Interface Areas**
+- Super Admin dashboard
+- Wedding management interface
+- User management interface
+- Role management interface
 
-**Key Modules**
-- Patient and doctor management
-- Online appointment booking
-- Doctor availability management
-- Authentication and role management
-- Reviews and feedback
-- Administrative dashboard
+**Live Demo:** [WEDORA](https://wedora-wedding-os.vercel.app/)
 
-**Technology:** React, Node.js, Express.js, MongoDB, Cloudinary
+**Repository:** [WEDORA Wedding OS](https://github.com/JUNAID82948/wedora-wedding-os)
+
+---
+
+### 04 — MEDICAL APPOINTMENT SYSTEM
+
+A web-based healthcare application focused on patient access and appointment booking.
+
+**Verified Interface Areas**
+- Healthcare landing page and services
+- Doctor listing and search
+- Doctor filtering
+- Patient registration and login
+- Appointment booking interface
+- Doctor and admin login entry points
+
+**Live Demo:** [Medical Appointment System](https://medical-appointment-frontened-git-main-junaid82949.vercel.app/)
 
 **Repositories:** [Frontend](https://github.com/JUNAID82948/medical-appointment-frontened) · [Backend](https://github.com/JUNAID82948/medical-appointment-backend)
 
 ---
 
-### 04 — AI FARMER ASSISTANT
+### 05 — JUNAID DIGITAL | Software Development Studio
 
-**An AI/ML-based agricultural assistance project.**
+My software development and freelancing brand, focused on building modern websites, full-stack applications, business systems, and digital products.
 
-Exploring machine learning and data-driven approaches for agricultural applications.
+**Website:** [JUNAID DIGITAL](https://junaid-digital.vercel.app/)
 
-**Technology:** Python, FastAPI, Streamlit, Machine Learning
+**Repository:** [GitHub Repository](https://github.com/JUNAID82948/junaid-digital)
 
 ---
 
@@ -155,8 +169,10 @@ Exploring machine learning and data-driven approaches for agricultural applicati
 
 ## EDUCATION
 
-**Bachelor of Technology — Artificial Intelligence & Data Science**  
+**Bachelor of Technology — Artificial Intelligence & Data Science**
+
 IES College of Technology, Bhopal
+2025 – 2029
 
 ---
 
@@ -179,9 +195,11 @@ IES College of Technology, Bhopal
   <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" />
 </a>
 
-<!-- Add your verified LinkedIn URL and professional email here. -->
+<a href="https://junaid-digital.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel" />
+</a>
 
-**Open to meaningful collaborations and suitable remote software development opportunities.**
+**Open to suitable software development internships, remote opportunities, and meaningful collaborations.**
 
 *Engineering ideas into useful digital products.*
 
